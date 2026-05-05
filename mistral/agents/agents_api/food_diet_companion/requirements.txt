@@ -1,5 +1,5 @@
 chainlit==2.3.0
-python-dotenv==1.1.0
+python-dotenv==1.2.2
 mistralai==1.9.2
 pydantic==2.10.5
 loguru==0.7.3
